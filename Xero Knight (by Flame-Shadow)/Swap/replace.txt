@@ -1,0 +1,88 @@
+Vengeful Spirit=>Vengeful Blast
+Howling Wraiths=>Burning Fury
+Shade Soul=>Nail Burst
+Abyss Shriek=>Tangled Storm
+Descending Dark=>Fool's Downfall
+
+Pale thing.=>Rusty thing.
+Pale one.=>Rusty one.
+little shadow=>strange spectre
+
+
+Stop there! Those who try to leave this kingdom are cursed. Better to rest here, until time itself sleeps.=>..? What's this! Have both my body and soul been broken as punishment? Would that I had not dreamt so highly..!
+Hope and freedom. I thought that strength alone could grant me these things. In my dreams I would cut that plague with my nails, and then I turned my weapons upon the King.=>I do not understand what has happened. Are you truly me? Did you dream as I - of cutting that plague with my nails? This must be a curse for turning against the King.
+When I awoke in this sacred place, I began to understand. Those who hope are already doomed.=>When I awoke in this sacred place, I became resigned... But now that I see you, I begin to wonder. Perhaps there is more going on.
+Do you still hope, wanderer? Will you flee? Or will you raise your weapon and doom us both?=>Do you still hope, then? Prove it to me! Let us cross nails and combat doom together.
+Ah... I can see now. Those who turn against the King are doomed as soon as they raise their weapon.=>Ah... Good. You are powerful despite your diminished frame.
+Do not call me a traitor. Simply call me a fool.=>I implore you... Strike back against the one who was our demise!
+I know you will not flee. Wherever you go... I will be watching.=>We cannot fail now. Wherever you go... I'll be with you.
+Cursed are those who turn against the King.=>This is my grave.<br>And yet...
+
+I mistook you for one of those mindless skulking husks=>I mistook you for an assassin long ago executed
+...So there were others...=>...Surely this isn't...
+Your noble bearing reminds me of our dear King. When he returns, I'll ask him if you can become a Knight! What jolly adventures we will have...=>Your valiant bearing contrasts with how I remember you from before. When the King returns, I'll ask him to reconsider your punishment.
+Ahh! Looking at you now, I can easily imagine you standing amongst them.=>Do you remember it too?
+
+
+if its a nail that needs=>if it's a nail that needs
+White Wanderer...=>Scarlet Specter...
+...Does it know of the face that hides beneath? Such remarkable contrast the Wyrm conceived....=>...A curious fissure rent upon the being beneath. The Wyrm's doing?...
+through here, little shadow?=>through here, strange spectre?
+That scream? Ooohh, distorted in such a way... It's not within the skills of us snails to do such a thing.=>That storm? Ooohh, inspired crafting. Are you perhaps part snail yourself?
+Wherever you draw this new power from, it's not a place my kind ever thought to look.=>I jest, of course. You have not the mucous. Anyway, enjoy your spell.
+a spirit that will=>a blob of Infection that will
+concentrated force of SOUL.=>concentrated force of Infection.
+Blast foes with screaming SOUL.=>Release Infection as a burning scream.
+Conjure a shadow that will fly forward and burn foes in its path.=>Conjure familiar nails that will shoot forward and skewer foes in their path.
+force of SOUL and Shadow.=>force of SOUL and Essence.
+Blast foes with screaming SOUL and Shadow.=>Whip foes with spectral tendrils.
+
+Welcome back to the waking world.=>Welcome back to the waking world.<br>Hm... and the living one, too.
+I thought perhaps I'd frightened you.=>I thought perhaps you'd returned to your grave.
+Such dreams are bountiful sources of Essence!=>Though apparently some can return in body... Quite the anomaly, wouldn't you say?
+You should search carefully near graves and other monuments. Why, I believe I saw an interesting gravestone here in the Resting Grounds.=>This was not done through the power of Essence and will alone, was it? There must be another's influence.
+If you do decide to disturb those dreams though, be prepared for a fight...=>What might you find at your grave?
+
+Come no closer, ghost.=>Come no closer, traitor.
+I know what you are. I know what you'd try to do. I can't allow it.=>I heard about you long ago. You should be dead. I shall remedy this oversight.
+No shadow will haunt me...=>No traitor will best me...
+Again we meet little ghost.=>Again we meet, traitor.
+Yours is resilience born of two voids.=>Yours is resilience born of two realms.
+If, knowing that truth, you'd still attempt a role in Hallownest's perpetuation, seek the Grave in Ash and the mark it would grant to one like you.=>You had no power over Hallownest before, and if you attempt to attain any again, I shall stand in your way.
+So you'd pursue the deeper truth? It isn't one the weak could bear.=>Still, you have come to this place. The power within isn't something the weak can bear.
+Prove yourself ready to face it. I'll not hold back. My needle is lethal and I'd feel no sadness in a weakling's demise.=>Prove yourself ready to take it. I'll not hold back. My needle is lethal and I'd feel no sadness in a traitor's demise.
+You could do it, if you had the will.=>I believe I begin to understand.
+But could you raise your nail once knowing its tragic conception? And knowing yourself?...=>You were not in control on that fateful day. Your goal now is more ambitious than I realized.
+Then do it, Ghost of Hallownest! Head onward. Burn that mark upon your shell and claim yourself as King.=>Then do it, Scarlet Avenger! Claim the old King's power as your own and try to succeed where he and his plans fell short.
+Ghost. I see you've faced the place of your birth,=>Xero. I see you've confronted the void,
+Though our strength is born of similar source, that part of you, that crucial emptiness, I do not share.=>I don't quite understand how you can withstand it. Does your vengance drive you to such ends?
+A difficult journey you would face, but a choice it can create. Prolong our world's stasis or face the heart of its infection.=>Your chosen path is difficult, but you've come this far.<br>Just don't fuck up.
+I'd urge you to take that harder path, but what end may come, the decision rests with you.=>That's right, I said it. Don't fuck up, or our world is doomed.
+and you head towards that fated goal.=>and you head towards your chosen goal.
+Ghost of Hallownest, you possess the strength to enact an end of your choosing. Would you supplant our birth-cursed sibling, or would you transcend it?=>Scarlet Avenger, you possess the strength to enact the end you desire. If you do not defeat this Light, you will doom this entire kingdom.
+
+Oh! One arrives. Far it walks to find me. Did it seek my aid? Or did the path carry it by chance to so pertinant a place?=>Oh! ...The traitor. Far it walks to find me. Did it seek my destruction too? Or did it stumble upon this place by mere chance?
+It is true. True, that you were awaited. No. Perhaps that is inaccurate. True one like you was awaited.=>...Ah. You seek a means to destroy your once-puppeteer.<br>That is, should you be believed. Are you truly loyal?
+I have a gift, held long for one of your kind. Half of a whole. When united, great power is granted, and on the path ahead, great power it will need.=>I see. I have a gift, intended for another, similar yet more suitable. Though perhaps enough time has passed...
+Only two obvious outcomes there are from such a thing.=>Time is running out, so I have decided take my chances with you. 
+The first is inevitable on current course, regression, all minds relinquished to that pernicious plague.=>Do not fail, for that will doom our Hallownest more quickly than mere inaction.
+The second I find preferable, and would seek your aid in its occurance, replacement.=>And you are inadequate as a vessel to contain that thing inside yourself.
+I implore you, usurp the Vessel. Its supposed strength was ill-judged. It was tarnished by an idea instilled. But you. You are free of such blemishes. You could contain that thing inside.=>This is a foolhardy path... My Wyrm, did you foresee this outcome? Is this to be the way of things?
+The Vessel may itself be weak, but it is much empowered by that force within.=>While you are familiar with the empowering effect of that force within, you were a common bug.
+To claim its role requires strength of some magnitude. Prepare yourself well before attempting the task.=>To break inside the Vessel and face the Light requires strength of great magnitude. Prepare yourself well before attempting the task.
+Is it more than simply a Vessel? I almost feel like I'm once again in the presence of my beloved Wyrm.=>It reminds me so of my beloved Wyrm.
+The Kingsoul... What is at the heart of it I wonder? If its curiosity wills it, it should seek out that place. That place where it was born, where it died, where it began...=>Such folly to put trust in this traitor, and yet... You should seek the birthplace of the Vessel. Knowlege may give you another advantage.
+Truly, it has been transformed by the revelations it found.=>I sense you have been transformed by the history you found.
+Does it... feel anything? Triumph? Or hate? If it does, I cannot sense it.=>I admit, part of me hoped it would destroy you. As it is...
+to use my spawn to grow its own.=>to use this once-traitor to foster its spawn.
+
+No mind to think.=>I have seen this path.
+No will to break.=>Your failure. ...And mine.
+No voice to cry suffering.=>With as many futures as I have seeded...
+Born of God and Void.=>One must succeed.
+You shall seal the blinding light that plagues their dreams.=>You shall challenge the blinding light that plagues their dreams.
+You are the Vessel.=>You know how it feels. Let it drive you on.
+You are the Hollow Knight.=>For Hallownest.
+
+...ANCIENT ENEMY...=>...MERE PAWN...
+

@@ -1,0 +1,4 @@
+1，此为防御者纹章特效的替换
+2，如若花瓣出现绿色，请将customknight的Dungfliter关闭后重进游戏
+
+（This is another version of the effect of Defender's Crest. If the petals appear green, turn off customknight's Dungfliter and re-enter the game)
